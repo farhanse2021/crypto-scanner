@@ -31,9 +31,11 @@
   "auto": true,
   "loggedAt": 1795860679725,
   "loggedAtPKT": "28 Nov 2026, 15:11:19",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "tp",
+  "closedAt": 1795860959999,
+  "closedAtPKT": "28 Nov 2026, 15:15:59",
+  "exitPrice": 0.052967376,
+  "pnlPct": 1.16
  },
  {
   "id": "t1795831466228_c54128",
