@@ -1,0 +1,11 @@
+📊 Daily report — 29 Nov 2026, 05:05:43 PKT (last 24h)
+
+Trades opened: 5
+Closed: ✅ TP 2 · ❌ SL 1 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 66.7%
+Open right now: 2
+
+All-time: 506 trades · TP 220 · SL 250 · timeout 34 · win rate 46.8%
+✅ NIGHT [Me] +1.16%
+✅ ETHFI [Me] +1.16%
+❌ TRUMP [Combined] -1.16%
