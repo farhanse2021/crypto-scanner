@@ -1,0 +1,12 @@
+📊 Daily report — 30 Nov 2026, 05:54:20 PKT (last 24h)
+
+Trades opened: 4
+Closed: ✅ TP 2 · ❌ SL 2 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 50.0%
+Open right now: 1
+
+All-time: 510 trades · TP 222 · SL 253 · timeout 34 · win rate 46.7%
+✅ DOT [Claude] +1.16%
+✅ WLD [Claude] +1.16%
+❌ ONDO [Me] -1.16%
+❌ NEAR [Claude] -1.16%
