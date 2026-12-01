@@ -1,0 +1,9 @@
+📊 Daily report — 01 Dec 2026, 13:44:51 PKT (last 24h)
+
+Trades opened: 3
+Closed: ✅ TP 1 · ❌ SL 0 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 100.0%
+Open right now: 2
+
+All-time: 515 trades · TP 225 · SL 254 · timeout 34 · win rate 47.0%
+✅ ATOM [Claude] +1.16%
