@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1796374677447_e5c9b0",
+  "source": "Claude",
+  "symbol": "LUNC",
+  "name": "Terra Classic",
+  "rank": 145,
+  "marketCap": 223631112,
+  "price": 4.065e-05,
+  "score": 88,
+  "adx1h": 42.277876206731,
+  "adx15m": 11.287323532009184,
+  "adx5m": 20.55295530777763,
+  "rsi": 61.02743853351206,
+  "atrPct": 0.5647584956236591,
+  "volRatio": 1.1483419381218833,
+  "marginPct": 1.8336128800598424,
+  "btcDom": 53.34657050644748,
+  "ethDom": 9.86895025128312,
+  "usdtDom": 9.02654391866855,
+  "ethBtcRatio": 0.030435529068161188,
+  "totalMcap": 1910496980127,
+  "total2": 891312361600,
+  "total3": 702766365079,
+  "breadthPct": 96.25,
+  "beatBtc": 77,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 4.017846e-05,
+  "tpPrice": 4.112154e-05,
+  "auto": true,
+  "loggedAt": 1796374677447,
+  "loggedAtPKT": "04 Dec 2026, 13:57:57",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1796315260622_052717",
   "source": "Claude",
   "symbol": "JST",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1796315260622,
   "loggedAtPKT": "03 Dec 2026, 21:27:40",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "tp",
+  "closedAt": 1796315819999,
+  "closedAtPKT": "03 Dec 2026, 21:36:59",
+  "exitPrice": 0.149443668,
+  "pnlPct": 1.16
  },
  {
   "id": "t1796315260622_2c0c9d",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1796315260622,
   "loggedAtPKT": "03 Dec 2026, 21:27:40",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1796317259999,
+  "closedAtPKT": "03 Dec 2026, 22:00:59",
+  "exitPrice": 0.11692772,
+  "pnlPct": -1.16
  },
  {
   "id": "t1796315260622_6fd7c0",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1796315260622,
   "loggedAtPKT": "03 Dec 2026, 21:27:40",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1796317679999,
+  "closedAtPKT": "03 Dec 2026, 22:07:59",
+  "exitPrice": 40.415676,
+  "pnlPct": -1.16
  },
  {
   "id": "t1796220301678_5ff782",
