@@ -1,0 +1,9 @@
+📊 Daily report — 05 Dec 2026, 06:25:52 PKT (last 24h)
+
+Trades opened: 2
+Closed: ✅ TP 0 · ❌ SL 1 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 0.0%
+Open right now: 1
+
+All-time: 525 trades · TP 228 · SL 262 · timeout 34 · win rate 46.5%
+❌ LUNC [Claude] -1.16%
