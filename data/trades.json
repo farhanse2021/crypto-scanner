@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1796488373027_f7e6ee",
+  "source": "Claude",
+  "symbol": "NEXO",
+  "name": "Nexo",
+  "rank": 95,
+  "marketCap": 470026569,
+  "price": 0.471,
+  "score": 84,
+  "adx1h": 38.22388180263227,
+  "adx15m": 21.291648334969985,
+  "adx5m": 19.048760127979367,
+  "rsi": 68.1910258847796,
+  "atrPct": 1.3404024248546673,
+  "volRatio": 2.377703880893483,
+  "marginPct": -1.7798487543786319,
+  "btcDom": 51.3697158977734,
+  "ethDom": 9.4783251114382,
+  "usdtDom": 10.394056080281562,
+  "ethBtcRatio": 0.030360075507314774,
+  "totalMcap": 1659887408875,
+  "total2": 807207962713,
+  "total3": 649878437616,
+  "breadthPct": 58.75,
+  "beatBtc": 47,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 0.46553639999999996,
+  "tpPrice": 0.4764636,
+  "auto": true,
+  "loggedAt": 1796488373027,
+  "loggedAtPKT": "05 Dec 2026, 21:32:53",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1796456149407_d81f06",
   "source": "Claude",
   "symbol": "AAVE",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1796456149407,
   "loggedAtPKT": "05 Dec 2026, 12:35:49",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1796462159999,
+  "closedAtPKT": "05 Dec 2026, 14:15:59",
+  "exitPrice": 76.927172,
+  "pnlPct": -1.16
  },
  {
   "id": "t1796456149407_58fa9d",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1796456149407,
   "loggedAtPKT": "05 Dec 2026, 12:35:49",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1796465639999,
+  "closedAtPKT": "05 Dec 2026, 15:13:59",
+  "exitPrice": 3.6976044e-05,
+  "pnlPct": -1.16
  },
  {
   "id": "t1796456149407_41b329",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1796456149407,
   "loggedAtPKT": "05 Dec 2026, 12:35:49",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1796457539999,
+  "closedAtPKT": "05 Dec 2026, 12:58:59",
+  "exitPrice": 0.37964443999999997,
+  "pnlPct": -1.16
  },
  {
   "id": "t1796429430644_c2d1be",
