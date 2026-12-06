@@ -1,0 +1,12 @@
+📊 Daily report — 06 Dec 2026, 05:38:13 PKT (last 24h)
+
+Trades opened: 5
+Closed: ✅ TP 0 · ❌ SL 4 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 0.0%
+Open right now: 1
+
+All-time: 530 trades · TP 228 · SL 267 · timeout 34 · win rate 46.1%
+❌ NEXO [Claude] -1.16%
+❌ AAVE [Claude] -1.16%
+❌ LUNC [Me] -1.16%
+❌ ETHFI [Combined] -1.16%
