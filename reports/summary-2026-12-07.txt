@@ -1,0 +1,15 @@
+📊 Daily report — 07 Dec 2026, 05:43:05 PKT (last 24h)
+
+Trades opened: 8
+Closed: ✅ TP 5 · ❌ SL 2 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 71.4%
+Open right now: 2
+
+All-time: 538 trades · TP 233 · SL 269 · timeout 34 · win rate 46.4%
+✅ ASTER [Claude] +1.16%
+✅ WLFI [Me] +1.16%
+✅ UNI [Combined] +1.16%
+❌ XRP [Claude] -1.16%
+✅ BCH [Me] +1.16%
+❌ LINK [Combined] -1.16%
+✅ VET [Me] +1.16%
