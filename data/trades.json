@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1796642578539_e657ec",
+  "source": "Me",
+  "symbol": "XLM",
+  "name": "Stellar",
+  "rank": 20,
+  "marketCap": 4372045186,
+  "price": 0.1229,
+  "score": 60,
+  "adx1h": 33.70705228459613,
+  "adx15m": 31.314150147952628,
+  "adx5m": 39.73306562144713,
+  "rsi": 57.58789831246635,
+  "atrPct": 0.4860082840150667,
+  "volRatio": 1.0318483211582279,
+  "marginPct": 2.925798940044202,
+  "btcDom": 52.57271915325702,
+  "ethDom": 9.923783601958402,
+  "usdtDom": 9.463197923788263,
+  "ethBtcRatio": 0.03106334746652114,
+  "totalMcap": 1823750282113,
+  "total2": 864955168241,
+  "total3": 683970136804,
+  "breadthPct": 22.5,
+  "beatBtc": 18,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 0.12147435999999999,
+  "tpPrice": 0.12432564,
+  "auto": true,
+  "loggedAt": 1796642578539,
+  "loggedAtPKT": "07 Dec 2026, 16:22:58",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1796609126555_3d7bd0",
   "source": "Claude",
   "symbol": "PEPE",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1796609126555,
   "loggedAtPKT": "07 Dec 2026, 07:05:26",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1796611559999,
+  "closedAtPKT": "07 Dec 2026, 07:45:59",
+  "exitPrice": 3.528588e-06,
+  "pnlPct": -1.16
  },
  {
   "id": "t1796609126555_a190f3",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1796609126555,
   "loggedAtPKT": "07 Dec 2026, 07:05:26",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "tp",
+  "closedAt": 1796610779999,
+  "closedAtPKT": "07 Dec 2026, 07:32:59",
+  "exitPrice": 0.5452524000000001,
+  "pnlPct": 1.16
  },
  {
   "id": "t1796609126555_17f40a",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1796609126555,
   "loggedAtPKT": "07 Dec 2026, 07:05:26",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1796615099999,
+  "closedAtPKT": "07 Dec 2026, 08:44:59",
+  "exitPrice": 0.20716864,
+  "pnlPct": -1.16
  },
  {
   "id": "t1796590017249_f91cb1",
