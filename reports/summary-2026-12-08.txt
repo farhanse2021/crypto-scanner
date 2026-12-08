@@ -1,0 +1,9 @@
+📊 Daily report — 08 Dec 2026, 11:17:11 PKT (last 24h)
+
+Trades opened: 3
+Closed: ✅ TP 0 · ❌ SL 1 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 0.0%
+Open right now: 2
+
+All-time: 544 trades · TP 235 · SL 273 · timeout 34 · win rate 46.3%
+❌ XLM [Me] -1.16%
