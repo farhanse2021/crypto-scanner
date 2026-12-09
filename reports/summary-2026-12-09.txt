@@ -1,0 +1,11 @@
+📊 Daily report — 09 Dec 2026, 08:56:50 PKT (last 24h)
+
+Trades opened: 5
+Closed: ✅ TP 1 · ❌ SL 2 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 33.3%
+Open right now: 2
+
+All-time: 549 trades · TP 237 · SL 276 · timeout 34 · win rate 46.2%
+❌ LINK [Claude] -1.16%
+✅ AAVE [Me] +1.16%
+❌ TRUMP [Combined] -1.16%
