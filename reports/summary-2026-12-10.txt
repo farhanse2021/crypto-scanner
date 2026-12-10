@@ -1,0 +1,9 @@
+📊 Daily report — 10 Dec 2026, 12:56:41 PKT (last 24h)
+
+Trades opened: 2
+Closed: ✅ TP 1 · ❌ SL 0 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 100.0%
+Open right now: 2
+
+All-time: 552 trades · TP 239 · SL 276 · timeout 35 · win rate 46.4%
+✅ BONK [Claude] +1.16%
