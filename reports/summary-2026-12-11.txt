@@ -1,0 +1,9 @@
+📊 Daily report — 11 Dec 2026, 14:27:45 PKT (last 24h)
+
+Trades opened: 1
+Closed: ✅ TP 0 · ❌ SL 0 · ⏱ timeout 1
+Win rate (24h, TP vs SL): -
+Open right now: 0
+
+All-time: 553 trades · TP 240 · SL 277 · timeout 36 · win rate 46.4%
+⏱ JST [Claude] +0.00%
