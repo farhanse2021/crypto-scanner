@@ -1,0 +1,9 @@
+📊 Daily report — 14 Dec 2026, 13:19:34 PKT (last 24h)
+
+Trades opened: 3
+Closed: ✅ TP 0 · ❌ SL 1 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 0.0%
+Open right now: 2
+
+All-time: 560 trades · TP 244 · SL 278 · timeout 36 · win rate 46.7%
+❌ ENA [Claude] -1.16%
