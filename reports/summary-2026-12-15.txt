@@ -1,0 +1,8 @@
+📊 Daily report — 15 Dec 2026, 19:28:45 PKT (last 24h)
+
+Trades opened: 0
+Closed: ✅ TP 0 · ❌ SL 0 · ⏱ timeout 0
+Win rate (24h, TP vs SL): -
+Open right now: 0
+
+All-time: 560 trades · TP 244 · SL 280 · timeout 36 · win rate 46.6%
