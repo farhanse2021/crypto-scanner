@@ -1,0 +1,10 @@
+📊 Daily report — 16 Dec 2026, 13:50:44 PKT (last 24h)
+
+Trades opened: 4
+Closed: ✅ TP 2 · ❌ SL 0 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 100.0%
+Open right now: 2
+
+All-time: 564 trades · TP 246 · SL 280 · timeout 36 · win rate 46.8%
+✅ HYPE [Claude] +1.16%
+✅ JST [Combined] +1.16%
