@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1797546070148_4fd6d1",
+  "source": "Me",
+  "symbol": "AERO",
+  "name": "Aerodrome Finance",
+  "rank": 119,
+  "marketCap": 285414079,
+  "price": 0.3579,
+  "score": 60,
+  "adx1h": 52.017696714996156,
+  "adx15m": 57.87978363029818,
+  "adx5m": 51.29156507799441,
+  "rsi": 57.9417790994118,
+  "atrPct": 0.585570080743855,
+  "volRatio": 0.3577880761572915,
+  "marginPct": 5.636776087663234,
+  "btcDom": 51.64164721912125,
+  "ethDom": 10.170652132212734,
+  "usdtDom": 9.607783632377547,
+  "ethBtcRatio": 0.03240440020953379,
+  "totalMcap": 1785415896065,
+  "total2": 863397717625,
+  "total3": 681809277723,
+  "breadthPct": 73.75,
+  "beatBtc": 59,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 0.35374836,
+  "tpPrice": 0.36205164,
+  "auto": true,
+  "loggedAt": 1797546070148,
+  "loggedAtPKT": "18 Dec 2026, 03:21:10",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1797532021595_5ede19",
   "source": "Claude",
   "symbol": "JST",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1797532021595,
   "loggedAtPKT": "17 Dec 2026, 23:27:01",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1797543779999,
+  "closedAtPKT": "18 Dec 2026, 02:42:59",
+  "exitPrice": 0.16056558,
+  "pnlPct": -1.16
  },
  {
   "id": "t1797532021595_a68294",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1797532021595,
   "loggedAtPKT": "17 Dec 2026, 23:27:01",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "tp",
+  "closedAt": 1797533699999,
+  "closedAtPKT": "17 Dec 2026, 23:54:59",
+  "exitPrice": 0.9074052,
+  "pnlPct": 1.16
  },
  {
   "id": "t1797532021595_5e65a4",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1797532021595,
   "loggedAtPKT": "17 Dec 2026, 23:27:01",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "tp",
+  "closedAt": 1797534899999,
+  "closedAtPKT": "18 Dec 2026, 00:14:59",
+  "exitPrice": 3.914892e-06,
+  "pnlPct": 1.16
  },
  {
   "id": "t1797513333052_f0b858",
