@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1797577536898_7ad6b2",
+  "source": "Claude",
+  "symbol": "TIA",
+  "name": "Celestia",
+  "rank": 127,
+  "marketCap": 247760721,
+  "price": 0.2477,
+  "score": 100,
+  "adx1h": 23.914675357429264,
+  "adx15m": 11.286089938253607,
+  "adx5m": 17.8049280368156,
+  "rsi": 58.92496888495181,
+  "atrPct": 0.28941479860249464,
+  "volRatio": 4.4380560832600935,
+  "marginPct": -0.04002321275947688,
+  "btcDom": 51.468668707462626,
+  "ethDom": 9.978984221035498,
+  "usdtDom": 9.786490506644602,
+  "ethBtcRatio": 0.03189977912139399,
+  "totalMcap": 1752507762487,
+  "total2": 850515348140,
+  "total3": 675632875049,
+  "breadthPct": 80.0,
+  "beatBtc": 64,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 0.24482668,
+  "tpPrice": 0.25057332000000004,
+  "auto": true,
+  "loggedAt": 1797577536898,
+  "loggedAtPKT": "18 Dec 2026, 12:05:36",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1797557586540_f296c5",
   "source": "Claude",
   "symbol": "VET",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1797557586540,
   "loggedAtPKT": "18 Dec 2026, 06:33:06",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1797560579999,
+  "closedAtPKT": "18 Dec 2026, 07:22:59",
+  "exitPrice": 0.00392889,
+  "pnlPct": -1.16
  },
  {
   "id": "t1797557586540_e71445",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1797557586540,
   "loggedAtPKT": "18 Dec 2026, 06:33:06",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1797559319999,
+  "closedAtPKT": "18 Dec 2026, 07:01:59",
+  "exitPrice": 0.046662364,
+  "pnlPct": -1.16
  },
  {
   "id": "t1797557586540_0386a0",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1797557586540,
   "loggedAtPKT": "18 Dec 2026, 06:33:06",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1797560459999,
+  "closedAtPKT": "18 Dec 2026, 07:20:59",
+  "exitPrice": 0.035414372,
+  "pnlPct": -1.16
  },
  {
   "id": "t1797546070148_4fd6d1",
