@@ -1,0 +1,17 @@
+📊 Daily report — 20 Dec 2026, 02:45:17 PKT (last 24h)
+
+Trades opened: 10
+Closed: ✅ TP 4 · ❌ SL 5 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 44.4%
+Open right now: 1
+
+All-time: 592 trades · TP 260 · SL 295 · timeout 36 · win rate 46.8%
+✅ VET [Me] +1.16%
+❌ ICP [Claude] -1.16%
+❌ ENA [Claude] -1.16%
+❌ NIGHT [Combined] -1.16%
+❌ VIRTUAL [Me] -1.16%
+✅ FIL [Combined] +1.16%
+✅ PUMP [Claude] +1.16%
+✅ AERO [Me] +1.16%
+❌ TIA [Combined] -1.16%
