@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1797810764333_1b8c76",
+  "source": "Claude",
+  "symbol": "NIGHT",
+  "name": "Midnight",
+  "rank": 79,
+  "marketCap": 683287105,
+  "price": 0.04129,
+  "score": 80,
+  "adx1h": 47.31232533949414,
+  "adx15m": 22.084561900069804,
+  "adx5m": 13.658516594362723,
+  "rsi": 56.179505584828206,
+  "atrPct": 0.46606394974102094,
+  "volRatio": 0.8311163253341245,
+  "marginPct": 1.7600862913309763,
+  "btcDom": 51.6220016252375,
+  "ethDom": 10.418830032513977,
+  "usdtDom": 9.412758872631679,
+  "ethBtcRatio": 0.03320817418700503,
+  "totalMcap": 1807150114921,
+  "total2": 874263053226,
+  "total3": 685979154320,
+  "breadthPct": 30.0,
+  "beatBtc": 24,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 0.040811035999999995,
+  "tpPrice": 0.041768964000000006,
+  "auto": true,
+  "loggedAt": 1797810764333,
+  "loggedAtPKT": "21 Dec 2026, 04:52:44",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1797799524089_456c1b",
   "source": "Claude",
   "symbol": "QNT",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1797799524089,
   "loggedAtPKT": "21 Dec 2026, 01:45:24",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1797802679999,
+  "closedAtPKT": "21 Dec 2026, 02:37:59",
+  "exitPrice": 122.186008,
+  "pnlPct": -1.16
  },
  {
   "id": "t1797799524089_663bc9",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1797799524089,
   "loggedAtPKT": "21 Dec 2026, 01:45:24",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1797802679999,
+  "closedAtPKT": "21 Dec 2026, 02:37:59",
+  "exitPrice": 67.151896,
+  "pnlPct": -1.16
  },
  {
   "id": "t1797788646240_af5ab5",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1797788646240,
   "loggedAtPKT": "20 Dec 2026, 22:44:06",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1797806159999,
+  "closedAtPKT": "21 Dec 2026, 03:35:59",
+  "exitPrice": 0.504084,
+  "pnlPct": -1.16
  },
  {
   "id": "t1797788646240_2b55a9",
