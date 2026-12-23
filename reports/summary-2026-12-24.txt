@@ -1,0 +1,11 @@
+📊 Daily report — 24 Dec 2026, 04:33:16 PKT (last 24h)
+
+Trades opened: 5
+Closed: ✅ TP 1 · ❌ SL 2 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 33.3%
+Open right now: 2
+
+All-time: 611 trades · TP 267 · SL 306 · timeout 36 · win rate 46.6%
+❌ ASTER [Me] -1.16%
+❌ ATOM [Me] -1.16%
+✅ JST [Combined] +1.16%
