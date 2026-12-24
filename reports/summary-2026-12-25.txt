@@ -1,0 +1,15 @@
+📊 Daily report — 25 Dec 2026, 04:16:49 PKT (last 24h)
+
+Trades opened: 7
+Closed: ✅ TP 3 · ❌ SL 4 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 42.9%
+Open right now: 1
+
+All-time: 618 trades · TP 270 · SL 311 · timeout 36 · win rate 46.5%
+❌ ENA [Me] -1.16%
+❌ WLFI [Combined] -1.16%
+✅ ADA [Me] +1.16%
+✅ VIRTUAL [Combined] +1.16%
+❌ PUMP [Me] -1.16%
+✅ AVAX [Combined] +1.16%
+❌ SKY [Me] -1.16%
