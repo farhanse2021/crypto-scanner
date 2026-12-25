@@ -1,0 +1,14 @@
+📊 Daily report — 26 Dec 2026, 04:13:30 PKT (last 24h)
+
+Trades opened: 9
+Closed: ✅ TP 3 · ❌ SL 3 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 50.0%
+Open right now: 3
+
+All-time: 627 trades · TP 274 · SL 314 · timeout 36 · win rate 46.6%
+❌ HBAR [Claude] -1.16%
+❌ ADA [Combined] -1.16%
+✅ ASTER [Claude] +1.16%
+❌ HYPE [Combined] -1.16%
+✅ SHIB [Claude] +1.16%
+✅ PUMP [Me] +1.16%
