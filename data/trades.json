@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1798325514562_3ad883",
+  "source": "Claude",
+  "symbol": "SKY",
+  "name": "Sky",
+  "rank": 63,
+  "marketCap": 1016683299,
+  "price": 0.04404,
+  "score": 88,
+  "adx1h": 17.369086638305912,
+  "adx15m": 25.36617544265096,
+  "adx5m": 13.500702801111009,
+  "rsi": 55.27931790483933,
+  "atrPct": 0.2062339706901108,
+  "volRatio": 1.1208631915403346,
+  "marginPct": 0.7065271849452552,
+  "btcDom": 52.781953367457746,
+  "ethDom": 10.265115178781366,
+  "usdtDom": 9.050064103654334,
+  "ethBtcRatio": 0.031992197025115826,
+  "totalMcap": 1876339226696,
+  "total2": 885970731046,
+  "total3": 693362348281,
+  "breadthPct": 43.75,
+  "beatBtc": 35,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 0.043529136,
+  "tpPrice": 0.044550864,
+  "auto": true,
+  "loggedAt": 1798325514562,
+  "loggedAtPKT": "27 Dec 2026, 03:51:54",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1798312929079_2d5921",
   "source": "Me",
   "symbol": "TAO",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1798312929079,
   "loggedAtPKT": "27 Dec 2026, 00:22:09",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "tp",
+  "closedAt": 1798314719999,
+  "closedAtPKT": "27 Dec 2026, 00:51:59",
+  "exitPrice": 190.38312,
+  "pnlPct": 1.16
  },
  {
   "id": "t1798312929079_ac44b2",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1798312929079,
   "loggedAtPKT": "27 Dec 2026, 00:22:09",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1798316519999,
+  "closedAtPKT": "27 Dec 2026, 01:21:59",
+  "exitPrice": 0.7333928,
+  "pnlPct": -1.16
  },
  {
   "id": "t1798297521969_ba45e8",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1798297521969,
   "loggedAtPKT": "26 Dec 2026, 20:05:21",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "timeout",
+  "closedAt": 1798325514562,
+  "closedAtPKT": "27 Dec 2026, 03:51:54",
+  "exitPrice": 0.17021,
+  "pnlPct": -0.035
  },
  {
   "id": "t1798297521969_0b0f9a",
