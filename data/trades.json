@@ -31,9 +31,11 @@
   "auto": true,
   "loggedAt": 1798250588206,
   "loggedAtPKT": "26 Dec 2026, 07:03:08",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1798255019999,
+  "closedAtPKT": "26 Dec 2026, 08:16:59",
+  "exitPrice": 30.195619999999998,
+  "pnlPct": -1.16
  },
  {
   "id": "t1798235989741_1fcdec",
@@ -105,9 +107,11 @@
   "auto": true,
   "loggedAt": 1798235989741,
   "loggedAtPKT": "26 Dec 2026, 02:59:49",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1798253579999,
+  "closedAtPKT": "26 Dec 2026, 07:52:59",
+  "exitPrice": 0.0031381699999999996,
+  "pnlPct": -1.16
  },
  {
   "id": "t1798235989741_b96c66",
