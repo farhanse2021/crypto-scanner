@@ -1,0 +1,15 @@
+📊 Daily report — 28 Dec 2026, 03:41:02 PKT (last 24h)
+
+Trades opened: 9
+Closed: ✅ TP 4 · ❌ SL 2 · ⏱ timeout 1
+Win rate (24h, TP vs SL): 66.7%
+Open right now: 3
+
+All-time: 641 trades · TP 281 · SL 320 · timeout 37 · win rate 46.8%
+✅ HYPE [Claude] +1.16%
+❌ WLFI [Combined] -1.16%
+✅ ONDO [Claude] +1.16%
+✅ UNI [Me] +1.16%
+❌ NIGHT [Combined] -1.16%
+✅ SKY [Claude] +1.16%
+⏱ JST [Claude] -0.04%
