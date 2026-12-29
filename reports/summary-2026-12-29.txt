@@ -1,0 +1,11 @@
+📊 Daily report — 29 Dec 2026, 07:05:45 PKT (last 24h)
+
+Trades opened: 5
+Closed: ✅ TP 1 · ❌ SL 1 · ⏱ timeout 1
+Win rate (24h, TP vs SL): 50.0%
+Open right now: 3
+
+All-time: 646 trades · TP 283 · SL 322 · timeout 38 · win rate 46.8%
+❌ ALGO [Me] -1.16%
+✅ SKY [Claude] +1.16%
+⏱ JST [Claude] -0.87%
