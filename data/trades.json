@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1798544271106_be77f2",
+  "source": "Me",
+  "symbol": "PENGU",
+  "name": "Pudgy Penguins",
+  "rank": 146,
+  "marketCap": 195729871,
+  "price": 0.003351,
+  "score": 75,
+  "adx1h": 31.71702801044678,
+  "adx15m": 34.04160444116402,
+  "adx5m": 37.22405343645061,
+  "rsi": 79.2657922585555,
+  "atrPct": 0.5254658003993117,
+  "volRatio": 1.9887226298528706,
+  "marginPct": 4.733350775516646,
+  "btcDom": 52.65431194537833,
+  "ethDom": 10.26761531402216,
+  "usdtDom": 9.1686079230493,
+  "ethBtcRatio": 0.03207492855071863,
+  "totalMcap": 1845488330160,
+  "total2": 873759147882,
+  "total3": 684271505476,
+  "breadthPct": 75.0,
+  "beatBtc": 60,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 0.0033121284,
+  "tpPrice": 0.0033898716,
+  "auto": true,
+  "loggedAt": 1798544271106,
+  "loggedAtPKT": "29 Dec 2026, 16:37:51",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1798515621665_785e40",
   "source": "Claude",
   "symbol": "AVAX",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1798515621665,
   "loggedAtPKT": "29 Dec 2026, 08:40:21",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1798529579999,
+  "closedAtPKT": "29 Dec 2026, 12:32:59",
+  "exitPrice": 5.6002744,
+  "pnlPct": -1.16
  },
  {
   "id": "t1798515621665_cc66de",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1798515621665,
   "loggedAtPKT": "29 Dec 2026, 08:40:21",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "timeout",
+  "closedAt": 1798544271106,
+  "closedAtPKT": "29 Dec 2026, 16:37:51",
+  "exitPrice": 3.462e-05,
+  "pnlPct": -0.058
  },
  {
   "id": "t1798515621665_5d466c",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1798515621665,
   "loggedAtPKT": "29 Dec 2026, 08:40:21",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "tp",
+  "closedAt": 1798515839999,
+  "closedAtPKT": "29 Dec 2026, 08:43:59",
+  "exitPrice": 2.2659840000000004,
+  "pnlPct": 1.16
  },
  {
   "id": "t1798492271347_58ead7",
