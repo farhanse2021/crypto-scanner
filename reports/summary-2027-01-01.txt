@@ -1,0 +1,10 @@
+📊 Daily report — 01 Jan 2027, 04:55:13 PKT (last 24h)
+
+Trades opened: 3
+Closed: ✅ TP 1 · ❌ SL 1 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 50.0%
+Open right now: 1
+
+All-time: 660 trades · TP 293 · SL 327 · timeout 39 · win rate 47.3%
+✅ JST [Claude] +1.16%
+❌ ZEC [Me] -1.16%
