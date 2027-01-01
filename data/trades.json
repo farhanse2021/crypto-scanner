@@ -1,5 +1,41 @@
 [
  {
+  "id": "t1798844056812_1281fa",
+  "source": "Me",
+  "symbol": "QNT",
+  "name": "Quant",
+  "rank": 43,
+  "marketCap": 1757391390,
+  "price": 121.12,
+  "score": 15,
+  "adx1h": 32.49732522065945,
+  "adx15m": 36.73667269716727,
+  "adx5m": 34.82521991194918,
+  "rsi": 38.86297676183005,
+  "atrPct": 1.3193259285101897,
+  "volRatio": 0.2763353959234285,
+  "marginPct": 2.6271941251544324,
+  "btcDom": 52.20390189271923,
+  "ethDom": 10.43629445604811,
+  "usdtDom": 9.223746863353883,
+  "ethBtcRatio": 0.03288197217435165,
+  "totalMcap": 1834169473017,
+  "total2": 876661440777,
+  "total3": 685242113750,
+  "breadthPct": 80.0,
+  "beatBtc": 64,
+  "breadthTotal": 80,
+  "direction": "long",
+  "slPrice": 119.715008,
+  "tpPrice": 122.52499200000001,
+  "auto": true,
+  "loggedAt": 1798844056812,
+  "loggedAtPKT": "02 Jan 2027, 03:54:16",
+  "status": "pending",
+  "closedAt": null,
+  "closedAtPKT": null
+ },
+ {
   "id": "t1798825534485_1fc65b",
   "source": "Claude",
   "symbol": "TAO",
@@ -31,9 +67,11 @@
   "auto": true,
   "loggedAt": 1798825534485,
   "loggedAtPKT": "01 Jan 2027, 22:45:34",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1798830179999,
+  "closedAtPKT": "02 Jan 2027, 00:02:59",
+  "exitPrice": 152.90547999999998,
+  "pnlPct": -1.16
  },
  {
   "id": "t1798825534485_45a504",
@@ -67,9 +105,11 @@
   "auto": true,
   "loggedAt": 1798825534485,
   "loggedAtPKT": "01 Jan 2027, 22:45:34",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1798834979999,
+  "closedAtPKT": "02 Jan 2027, 01:22:59",
+  "exitPrice": 72.479372,
+  "pnlPct": -1.16
  },
  {
   "id": "t1798825534485_246d67",
@@ -103,9 +143,11 @@
   "auto": true,
   "loggedAt": 1798825534485,
   "loggedAtPKT": "01 Jan 2027, 22:45:34",
-  "status": "pending",
-  "closedAt": null,
-  "closedAtPKT": null
+  "status": "sl",
+  "closedAt": 1798827299999,
+  "closedAtPKT": "01 Jan 2027, 23:14:59",
+  "exitPrice": 4.754204,
+  "pnlPct": -1.16
  },
  {
   "id": "t1798796794319_18f757",
