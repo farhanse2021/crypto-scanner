@@ -1,0 +1,15 @@
+📊 Daily report — 02 Jan 2027, 05:17:40 PKT (last 24h)
+
+Trades opened: 8
+Closed: ✅ TP 3 · ❌ SL 4 · ⏱ timeout 0
+Win rate (24h, TP vs SL): 42.9%
+Open right now: 1
+
+All-time: 668 trades · TP 296 · SL 332 · timeout 39 · win rate 47.1%
+❌ TAO [Claude] -1.16%
+❌ HYPE [Me] -1.16%
+❌ ETC [Combined] -1.16%
+✅ ARB [Claude] +1.16%
+❌ NIGHT [Me] -1.16%
+✅ SKY [Combined] +1.16%
+✅ FET [Claude] +1.16%
